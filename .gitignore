@@ -1,0 +1,13 @@
+# IDE-specific files
+.project
+.classpath
+.settings/
+.vscode
+
+# macOS specific files
+.DS_Store
+.localized
+
+# Windows specific files
+Thumbs.db
+Desktop.ini
